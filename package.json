@@ -11,7 +11,7 @@
     "check": "node scripts/patch.mjs --dry-run"
   },
   "devDependencies": {
-    "@electron/asar": "^3.2.17",
+    "@electron/asar": "^4.3.4",
     "@electron/fuses": "^1.8.0"
   }
 }
